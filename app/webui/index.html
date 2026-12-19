@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Port Keeper</title>
+<style>
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,"Noto Sans SC",sans-serif; background:#0f172a; color:#e2e8f0; }
+  header { padding:18px 22px; background:#111c33; border-bottom:1px solid #1f2f4d; display:flex; justify-content:space-between; align-items:center; }
+  header h1 { margin:0; font-size:18px; }
+  .badge { font-size:12px; padding:4px 10px; border-radius:999px; background:#17351f; color:#7ee2a8; }
+  main { padding:22px; display:grid; gap:18px; max-width:1200px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; }
+  .card { background:#111c33; border:1px solid #1f2f4d; border-radius:12px; padding:16px; }
+  .card h2 { margin:0 0 10px; font-size:13px; color:#93a7c4; letter-spacing:.04em; text-transform:uppercase; }
+  .stat { font-size:26px; font-weight:700; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th,td { text-align:left; padding:8px 6px; border-bottom:1px solid #1f2f4d; vertical-align:top; }
+  th { color:#93a7c4; } .muted { color:#64748b; } .warn { color:#fca5a5; }
+  button { font:inherit; border-radius:8px; border:1px solid #2563eb; background:#2563eb; color:#fff; padding:8px 12px; cursor:pointer; }
+  button.secondary { background:transparent; border-color:#2a3b5c; color:#93a7c4; }
+</style>
+</head>
+<body>
+<header><h1>Port Keeper</h1><span class="badge" id="badge">就绪</span></header>
+<main>
+  <section class="grid">
+    <div class="card"><h2>应用数</h2><div class="stat" id="apps">-</div></div>
+    <div class="card"><h2>声明端口</h2><div class="stat" id="declared">-</div></div>
+    <div class="card"><h2>监听端口</h2><div class="stat" id="listening">-</div></div>
+    <div class="card"><h2>冲突</h2><div class="stat warn" id="conflicts">-</div></div>
+    <div class="card"><h2>推荐空闲端口</h2><div class="stat" id="free" style="font-size:16px">-</div></div>
+  </section>
+  <section class="card">
+    <h2>操作</h2>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <button id="scan">重新扫描</button>
+      <button class="secondary" id="rec">推荐端口</button>
+      <span class="muted" id="meta"></span>
+    </div>
+  </section>
+  <section class="card">
+    <h2>应用声明端口</h2>
+    <table><thead><tr><th>应用</th><th>类型</th><th>声明宿主机端口</th><th>根目录</th></tr></thead><tbody id="apps-body"></tbody></table>
+  </section>
+  <section class="card">
+    <h2>冲突 / 未监听</h2>
+    <div id="issues" class="muted">-</div>
+  </section>
+</main>
+<script>
+const APP_ID = "port-keeper";
+const badge = document.getElementById("badge");
+function setBadge(t, ok=true){ badge.textContent=t; badge.style.background=ok?"#17351f":"#3b1a1a"; badge.style.color=ok?"#7ee2a8":"#fca5a5"; }
+async function api(p){ const r = await fetch(p); if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); }
+async function doScan(){
+  setBadge("扫描中...");
+  try {
+    const d = await api("/api/scan");
+    document.getElementById("apps").textContent = d.summary.apps;
+    document.getElementById("declared").textContent = d.summary.declared_ports;
+    document.getElementById("listening").textContent = d.summary.listening_ports;
+    document.getElementById("conflicts").textContent = d.summary.conflicts;
+    document.getElementById("free").textContent = (d.recommended_free||[]).join(", ");
+    document.getElementById("meta").textContent = "扫描时间 " + d.generated_at;
+    const tb = document.getElementById("apps-body"); tb.innerHTML="";
+    for (const a of d.apps) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = `<td>${a.app_id}</td><td>${a.type}</td><td>${a.ports.join(", ")||"-"}</td><td class="muted">${a.root}</td>`;
+      tb.appendChild(tr);
+    }
+    const issues = document.getElementById("issues");
+    const parts = [];
+    for (const c of d.conflicts||[]) parts.push(`冲突 port ${c.port}: ${c.apps.join(", ")}`);
+    if ((d.declared_not_listening||[]).length) parts.push("声明但未监听: " + d.declared_not_listening.join(", "));
+    issues.textContent = parts.join(" | ") || "无";
+    setBadge("就绪");
+  } catch (e) { setBadge("错误", false); document.getElementById("meta").textContent = String(e); }
+}
+async function doRecommend(){
+  try { const d = await api("/api/recommend?n=5"); document.getElementById("free").textContent = (d.recommended||[]).join(", "); } catch(e){}
+}
+document.getElementById("scan").onclick = doScan;
+document.getElementById("rec").onclick = doRecommend;
+doScan();
+</script>
+</body>
+</html>

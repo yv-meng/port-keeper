@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[zh-hk]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[en-us]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[fr-fr]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[de-de]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[it-it]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[es-es]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[hu-hu]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[ja-jp]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[ko-kr]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[pl-pl]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[ru-ru]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[tr-tr]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[pt-pt]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[cs-cz]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[da-dk]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[nl-nl]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[nb-no]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[sv-se]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[el-gr]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[ro-ro]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[th-th]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[vi-vn]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[id-id]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[ar-sa]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+
+[he-il]
+name = "Port Keeper"
+auth = "Awa"
+descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
+release_note = "1. Initial release."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。"

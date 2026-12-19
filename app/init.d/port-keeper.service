@@ -1,0 +1,22 @@
+[Unit]
+Description=Port Keeper - port scanner and recommender
+After=network.target
+
+[Service]
+Type=simple
+User=port-keeper
+Group=port-keeper
+ExecStart=/usr/local/port-keeper/bin/port-keeper
+Environment=DATA_DIR=/usr/local/port-keeper/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/port-keeper/data /usr/local/port-keeper/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target

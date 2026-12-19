@@ -1,0 +1,9 @@
+Package: port-keeper
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Depends: python3 (>= 3.8), systemd
+Maintainer: Awa <wangzining074@gmail.com>
+Description: Port Keeper for TOS
+ Scan declared app ports and listening ports, detect conflicts and recommend free ports.
