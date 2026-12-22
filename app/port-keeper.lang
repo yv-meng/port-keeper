@@ -2,180 +2,155 @@
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [zh-hk]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [en-us]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [fr-fr]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [de-de]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [it-it]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [es-es]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [hu-hu]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [ja-jp]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [ko-kr]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper：扫描已安装应用声明的端口与系统监听端口，检测端口冲突与未监听声明，并推荐空闲端口。"
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [pl-pl]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [ru-ru]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [tr-tr]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [pt-pt]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [cs-cz]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [da-dk]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [nl-nl]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [nb-no]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [sv-se]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [el-gr]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [ro-ro]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [th-th]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [vi-vn]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [id-id]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [ar-sa]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
-
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"
 [he-il]
 name = "Port Keeper"
 auth = "Awa"
 descript = "Port Keeper: scans declared ports of installed apps and system listening ports, detects conflicts and missing listeners, and recommends free ports."
-release_note = "1. Initial release."
-important = "只读扫描；可在页面配置自定义根与推荐端口范围。"
+release_note = "Rectified per review comments: create service group and user in postinst so the service starts on a clean install."
+important = "只读扫描；可在页面配置自定义根与推荐端口范围。 Privacy Policy: https://github.com/yv-meng/tos-privacy"

@@ -1,5 +1,12 @@
 #!/bin/sh
 set -e
+# D18: platform clean install does not provision the service group/user; create them here
+if ! getent group port-keeper >/dev/null 2>&1; then
+  groupadd --system port-keeper 2>/dev/null || true
+fi
+if ! id -u port-keeper >/dev/null 2>&1; then
+  useradd --system --gid port-keeper --home-dir /usr/local/port-keeper --shell /usr/sbin/nologin port-keeper 2>/dev/null || true
+fi
 APP_ID=port-keeper
 APP_DIR=/usr/local/$APP_ID
 mkdir -p "$APP_DIR/data" "$APP_DIR/logs" /var/api 2>/dev/null || true

@@ -35,3 +35,5 @@ Shared Folder: None。
 ## 许可
 
 MIT（应用代码）；不含任何上游应用代码。
+
+Privacy Policy: https://github.com/yv-meng/tos-privacy

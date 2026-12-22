@@ -1,3 +1,6 @@
+## 1.0.1
+- Rectified per review comments: create service group and user in postinst so the service starts on a clean install.
+
 # Port Keeper CHANGELOG
 
 ## 1.0.0 (2026-12-19)
